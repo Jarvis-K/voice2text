@@ -9,5 +9,4 @@ if [ ! -d ".venv" ]; then
 fi
 
 source .venv/bin/activate
-exec python3 voice2paste.py "$@"
-
+exec python3 chatgpt_mac_dictation.py "$@"

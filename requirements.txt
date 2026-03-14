@@ -1,6 +1,3 @@
-numpy>=1.24.0
-openai>=1.0.0
 pynput>=1.7.6
-sounddevice>=0.4.6
 pyobjc-framework-ApplicationServices>=12.1
 pyobjc-framework-AppKit>=12.1
